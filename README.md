@@ -22,7 +22,7 @@
 
 ## 技能目录
 
-每个链接都指向可以单独安装的目录。土豆模式附带[比较和验收手册](skills/poteto-mode/playbooks/eval.md)，包括盲测、多个候选择优和多轮调优。独立评测需要客户端能提供隔离环境。
+每个链接都指向可以单独安装的目录。土豆模式附带[比较和验收手册](skills/poteto-mode/playbooks/eval.md)，涵盖盲测、方案择优、自动验收和多轮调优。已有逐题判定时，可用[配对统计脚本](skills/poteto-mode/scripts/paired_outcomes.py)核对题号、未决项和局部改善但整体没有改善的案例。独立评测需要客户端能提供隔离环境。
 
 | 用途 | 选哪个 |
 | --- | --- |
@@ -38,7 +38,7 @@
 
 ## 本地脚本
 
-在仓库根目录可以用以下命令做只读检查。两个 Python 工具只用标准库，需要 Python 3.9 或更新版。单独安装时，把脚本路径换成安装位置。
+在仓库根目录可以用以下命令做只读检查。Python 工具只用标准库，需要 Python 3.9 或更新版。单独安装时，把脚本路径换成安装位置。
 
 ```sh
 python3 -I skills/mac-tools/scripts/module_ctl.py where python3
