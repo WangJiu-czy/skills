@@ -1,10 +1,10 @@
 # 土豆姐与常用 Agent Skills
 
-[土豆模式](skills/poteto-mode/SKILL.md) 可以单独使用。告诉它你想达到什么效果、有什么限制、哪些地方已经满意。方向还没定时，可以让它查证前提、尝试新方法、做出能比较的小样。方向已经定了，就让它保留有效的做法，按要求交付。
+[土豆模式](skills/poteto-mode/SKILL.md) 从你想做到的事出发。你可以只说目的，让 AI 自己找办法。它可以探索你还没想到的可能，也可以沿着你认可的方向直接把事情做完。
 
 ## 用 Codex 安装
 
-把下面这句话发给 Codex 就能安装通用版。它不依赖特定操作系统或其他技能。
+把下面这句话发给 Codex 就能安装。土豆模式可以独立使用，其他技能按需选用。
 
 > 请用 $skill-installer 从 WangJiu-czy/skills 安装 skills/poteto-mode。如果已经有同名技能，先比较差异，保留现有文件。
 
@@ -14,19 +14,19 @@
 
 ## 第一次使用
 
-- **弄懂现象**　“$poteto-mode 这两次活动的总出席率提高了，但新老成员各自的出席率都下降了。这怎么可能？用一组小数字演示，再教我下次怎么判断。”
-- **尝试新想法**　“$poteto-mode 只用纸笔和一张桌子，怎么让四个陌生人发现同一个声音能听出不同故事？给我一份三分钟的主持稿。”
+- **弄懂现象**　“$poteto-mode 读书会总出席率提高了，但新老成员各自的出席率都下降了。我想知道换了邀请语到底有没有用。”
+- **尝试新想法**　“$poteto-mode 我想让四个陌生人亲身体验，同一个声音也能听出不同的故事。手边只有纸笔和一张桌子。”
 - **接手项目**　“用土豆模式看交接记录和最新测试结果。先列出已经证实的结论，再找第一个可以复现的失败。全程只读。”
 - **查工具**　“用 mac-tools 查一下当前 PATH 下的 python3 指向哪儿，有没有另一个同名入口。只检查路径。”
 - **查安装**　“用 local-automation 统计这个技能目录里的 Skill 和脚本数量，不读取文件内容。”
 
 ## 技能目录
 
-每个链接都指向可以单独安装的目录。土豆模式目录另附可选的[比较和验收手册](skills/poteto-mode/playbooks/eval.md)，涵盖盲测、方案择优、自动验收和多轮调优。已有逐题判定时，可用[配对统计脚本](skills/poteto-mode/scripts/paired_outcomes.py)核对题号、未决项和局部改善但整体没有改善的案例。独立评测需要客户端能提供隔离环境。
+每个链接都指向可以单独安装的目录。土豆模式目录另附可选的[比较和验收手册](skills/poteto-mode/playbooks/eval.md)，涵盖盲测、方案择优、自动验收和多轮调优。已有逐题判定时，可用[配对统计脚本](skills/poteto-mode/scripts/paired_outcomes.py)核对题号、未决项和局部改善但整体没有改善的案例。[换序评票](skills/poteto-mode/scripts/paired_votes.py)可核对展示顺序带来的分歧，[加载检查](skills/poteto-mode/scripts/check_preload.py)可核对 Codex 单轮记录是否包含指定的技能全文。独立评测需要客户端能提供隔离环境。
 
 | 用途 | 选哪个 |
 | --- | --- |
-| 土豆模式 | [poteto-mode](skills/poteto-mode/) 理解意图、主动探索、试做与验证 · [poteto-help](skills/poteto-help/) 查用法 |
+| 土豆模式 | [poteto-mode](skills/poteto-mode/) 从目标出发，探索和实现 · [poteto-help](skills/poteto-help/) 查用法 |
 | 本机工具 | [mac-tools](skills/mac-tools/) 找命令和路径 · [local-automation](skills/local-automation/) 盘点技能、调用指定工具 |
 | 说清需求 | [in-your-own-words](skills/in-your-own-words/) 复述目标 · [bro](skills/bro/) 说人话 · [sharpen](skills/sharpen/) 改提示词 · [reframe](skills/reframe/) 找专业说法 |
 | 了解进度 | [ketchup](skills/ketchup/) 看本轮进度 · [recall](skills/recall/) 核对获准查阅的历史 |
