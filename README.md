@@ -1,32 +1,32 @@
 # 土豆姐与常用 Agent Skills
 
-想让 Agent 接手一段没做完的工作，可以从 [土豆模式](skills/poteto-mode/SKILL.md) 开始。它会先核对目标、已经验证的结果和剩下的缺口，再按需使用配套技能。想查 Mac 上的工具路径，直接用 [mac-tools](skills/mac-tools/SKILL.md) 就够了。
+[土豆模式](skills/poteto-mode/SKILL.md) 可以单独使用。告诉它你想达到什么效果、有什么限制、哪些地方已经满意。方向还没定时，可以让它查证前提、尝试新方法、做出能比较的小样。方向已经定了，就让它保留有效的做法，按要求交付。
 
 ## 用 Codex 安装
 
-把下面这句话发给 Codex 即可安装三个常用入口。已经装过土豆模式的话，去掉 `skills/poteto-mode` 即可。
+把下面这句话发给 Codex 就能安装通用版。它不依赖特定操作系统或其他技能。
 
-> 请用 $skill-installer 从 GitHub 仓库 WangJiu-czy/skills 安装 skills/poteto-mode、skills/mac-tools 和 skills/local-automation。遇到已安装的同名技能就跳过，保留原文件。
+> 请用 $skill-installer 从 WangJiu-czy/skills 安装 skills/poteto-mode。如果已经有同名技能，先比较差异，保留现有文件。
 
-只装一个也可以。将下面的链接换成表格中任意一个技能目录的 GitHub 链接。
-
-> 请用 $skill-installer 安装 https://github.com/WangJiu-czy/skills/tree/main/skills/mac-tools
+按需加装其他技能时，将 `skills/poteto-mode` 换成下方表格中的技能路径即可。
 
 也可以下载仓库，把选中的 `skills/<名称>/` 完整目录放进客户端支持的技能目录。保留其中的 `SKILL.md`、脚本、参考材料和许可。安装后在新会话里点名试用。
 
 ## 第一次使用
 
+- **弄懂现象**　“$poteto-mode 这两次活动的总出席率提高了，但新老成员各自的出席率都下降了。这怎么可能？用一组小数字演示，再教我下次怎么判断。”
+- **尝试新想法**　“$poteto-mode 只用纸笔和一张桌子，怎么让四个陌生人发现同一个声音能听出不同故事？给我一份三分钟的主持稿。”
 - **接手项目**　“用土豆模式看交接记录和最新测试结果。先列出已经证实的结论，再找第一个可以复现的失败。全程只读。”
 - **查工具**　“用 mac-tools 查一下当前 PATH 下的 python3 指向哪儿，有没有另一个同名入口。只检查路径。”
 - **查安装**　“用 local-automation 统计这个技能目录里的 Skill 和脚本数量，不读取文件内容。”
 
 ## 技能目录
 
-每个链接都指向可以单独安装的目录。土豆模式附带[比较和验收手册](skills/poteto-mode/playbooks/eval.md)，涵盖盲测、方案择优、自动验收和多轮调优。已有逐题判定时，可用[配对统计脚本](skills/poteto-mode/scripts/paired_outcomes.py)核对题号、未决项和局部改善但整体没有改善的案例。独立评测需要客户端能提供隔离环境。
+每个链接都指向可以单独安装的目录。土豆模式目录另附可选的[比较和验收手册](skills/poteto-mode/playbooks/eval.md)，涵盖盲测、方案择优、自动验收和多轮调优。已有逐题判定时，可用[配对统计脚本](skills/poteto-mode/scripts/paired_outcomes.py)核对题号、未决项和局部改善但整体没有改善的案例。独立评测需要客户端能提供隔离环境。
 
 | 用途 | 选哪个 |
 | --- | --- |
-| 土豆模式 | [poteto-mode](skills/poteto-mode/) 接手和验收任务 · [poteto-help](skills/poteto-help/) 查用法 |
+| 土豆模式 | [poteto-mode](skills/poteto-mode/) 理解意图、主动探索、试做与验证 · [poteto-help](skills/poteto-help/) 查用法 |
 | 本机工具 | [mac-tools](skills/mac-tools/) 找命令和路径 · [local-automation](skills/local-automation/) 盘点技能、调用指定工具 |
 | 说清需求 | [in-your-own-words](skills/in-your-own-words/) 复述目标 · [bro](skills/bro/) 说人话 · [sharpen](skills/sharpen/) 改提示词 · [reframe](skills/reframe/) 找专业说法 |
 | 了解进度 | [ketchup](skills/ketchup/) 看本轮进度 · [recall](skills/recall/) 核对获准查阅的历史 |
